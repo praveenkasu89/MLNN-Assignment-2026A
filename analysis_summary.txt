@@ -1,0 +1,10 @@
+Original data records retained in cleaned file: 776
+Rows with labelled outcomes used for supervised ML: 776
+Rows with missing/invalid target retained but not used for supervised ML: 0
+Primary selection metric: ROC-AUC, because it evaluates ranking across thresholds and is more informative than accuracy alone when classes are imbalanced.
+Also inspect recall and F1: recall matters for limiting missed positive cases; F1 balances precision and recall.
+80_20 | Random Forest: Accuracy=0.756, Precision=0.614, Recall=0.796, F1=0.694, ROC-AUC=0.827, CV ROC-AUC=0.832
+80_20 | XGBoost: Accuracy=0.737, Precision=0.627, Recall=0.593, F1=0.610, ROC-AUC=0.824, CV ROC-AUC=0.832
+70_30 | Random Forest: Accuracy=0.747, Precision=0.625, Recall=0.679, F1=0.651, ROC-AUC=0.819, CV ROC-AUC=0.823
+70_30 | XGBoost: Accuracy=0.730, Precision=0.636, Recall=0.519, F1=0.571, ROC-AUC=0.814, CV ROC-AUC=0.815
+Best observed test result by ROC-AUC (tie-break F1): Random Forest on 80_20 (ROC-AUC=0.827, F1=0.694).

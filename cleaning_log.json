@@ -1,0 +1,50 @@
+{
+ "text_fixes": {
+  "Pregnancies": {
+   "text_values_fixed": 68
+  },
+  "Glucose": {
+   "text_values_fixed": 85
+  },
+  "BloodPressure": {
+   "text_values_fixed": 80
+  },
+  "SkinThickness": {
+   "text_values_fixed": 0
+  },
+  "Insulin": {
+   "text_values_fixed": 16
+  },
+  "BMI": {
+   "text_values_fixed": 106
+  },
+  "DiabetesPedigree": {
+   "text_values_fixed": 119
+  },
+  "Age": {
+   "text_values_fixed": 0
+  }
+ },
+ "value_fixes": {
+  "BloodPressure_-999_sentinel": 9,
+  "Glucose_zero_to_missing": 5,
+  "BloodPressure_zero_to_missing": 33,
+  "SkinThickness_zero_to_missing": 230,
+  "Insulin_zero_to_missing": 369,
+  "BMI_zero_to_missing": 10,
+  "Age_impossible": [
+   500.0,
+   -25.0
+  ]
+ },
+ "medians": {
+  "Pregnancies": 3.0,
+  "Glucose": 117.0,
+  "BloodPressure": 72.0,
+  "SkinThickness": 29.0,
+  "Insulin": 126.5,
+  "BMI": 32.1,
+  "DiabetesPedigree": 0.372,
+  "Age": 29.0
+ }
+}
